@@ -11,5 +11,8 @@
         ]
       }
     ]
+  },
+  "webcredentials": {
+    "apps": ["5898JA34YL.com.meetyr.app"]
   }
 }
