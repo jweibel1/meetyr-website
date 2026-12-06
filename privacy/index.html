@@ -88,16 +88,16 @@
           team looks at it, unless that person has already used their 50 reports for the day.
         </li>
         <li>
-          <strong>Question photos, videos and voice clips:</strong> you can add one to a question you ask. Before a
+          <strong>Question and discussion photos, videos and voice clips:</strong> you can add one to a question you ask, and a photo to a discussion you start. Before a
           photo or video leaves your phone, the app removes its location and other saved details: photos are saved
           again as a smaller copy, and videos keep only their first 30 seconds, with sound. Voice clips are recorded in
-          the app, up to 30 seconds. We store them privately, and only members of that question's community, and Meetyr's
-          team, can open them. They stay with the question after it closes. A report hides one the same way as a
+          the app, up to 30 seconds. We store them privately, and only members of that question's or discussion's community, and Meetyr's
+          team, can open them. They stay with the question after it closes, and with the discussion. A report hides one the same way as a
           comment, and Meetyr's team looks at it. Still pictures taken from each video for the automatic safety checks (below) are stored privately with it.
           No member can open them, and they're deleted with the video.
         </li>
         <li>
-          <strong>Automatic safety checks:</strong> each question photo, video and voice clip is checked automatically
+          <strong>Automatic safety checks:</strong> each question or discussion photo, video and voice clip is checked automatically
           when it's added, and anything that fails is hidden. Microsoft's PhotoDNA compares photos, and the still
           pictures from videos, with known child sexual abuse images, using only a fingerprint of each picture, never
           the picture itself. OpenAI checks the pictures for nudity, violence and the like, and turns the sound of
@@ -137,7 +137,7 @@
           deleted on the same schedule as a question photo's (see Keeping and deleting information).
         </li>
         <li><strong>Messages to us:</strong> what you write to Meetyr in the app (Message Meetyr) and anything you send to our support address. In the app we keep your words, the subject line the app fills in, when each message was sent and when it was read, and, for our replies, which of our team wrote them.</li>
-        <li><strong>Chats:</strong> the messages you write in dialogues and group chats, the questions you ask there and the answers you give, who they're with and when, and a group chat's topic.</li>
+        <li><strong>Chats:</strong> the messages you write in chats and group chats, the questions you ask there and the answers you give, who they're with and when, and a group chat's topic.</li>
         <li><strong>Profile questions:</strong> the question on your profile, and your answers to others'. Whoever asks picks Public or Anonymous. On a Public question, the person who asked sees your name with your answer, and the app tells you so before you answer; on an Anonymous one, they see answers without names. Only the person who asked sees the answers, three at a time. Meetyr keeps who wrote each answer and, on a Public question, that you were told your name would show.</li>
         <li><strong>Community scores:</strong> if a community's host turns them on and you join in, that you joined, each thumb you give and get, who gave it and when, and your score in that community.</li>
       </ul>
@@ -179,7 +179,7 @@
         </li>
         <li>
           <strong>Camera:</strong> used only when you take a profile photo, scan a QR code, or take a photo or video for
-          a community question. We store only the profile photo you choose and the photos and videos you post to a
+          a community question or discussion. We store only the profile photo you choose and the photos and videos you post to a
           community.
         </li>
         <li>
@@ -208,6 +208,21 @@
         </li>
         <li>
           <strong>Your deck:</strong> we keep a record of each deck we deal you in the app. It holds when the deck was dealt, how long that took, and what you chose to show and how far. It holds each card in order and why it was dealt: a stop, a meeting, a scan, a member near you, or the nearest people and places. It holds what you did with each card: whether it came up, and whether you rated it, skipped it, said "Not here" or undid it. Because a deck is made from what's near you, this record can show roughly where you were, and which members were near you, when each deck was dealt. We use it to run your deck, to improve it and to count how well it works. No other member sees it. With Places or People on, we keep it while your account exists. With both off, the cards dealt because they were nearest you are deleted after 90 days, and the rest of the record is kept while your account exists. Turning Places off deletes the cards dealt from your stops. Turning People off deletes the cards dealt from the notes it deletes, in your deck and in the other member's. What was done with each card goes with it. If you turn Meetyr's location off in iPhone's Settings, the whole record goes with your notes (see Places and People).
+        </li>
+        <li>
+          <strong>Profiles you open:</strong> when you open someone's profile, we keep that you opened it for up to 3 days, so it stays
+          in your deck until you rate it. No one else sees it. We don't keep it for a health place in a state whose law covers it.
+        </li>
+        <li>
+          <strong>The place you last opened Meetyr from:</strong> we keep it for up to an hour, one place at a time and replaced each
+          time, so opening Meetyr again within 15 minutes from the same spot gives you the same deck. We never keep it when you're most
+          likely at a health place a state law covers.
+        </li>
+        <li>
+          <strong>Visit reminders:</strong> about an hour after you open Meetyr at a place we're sure you're at, your phone itself may show
+          one reminder to rate that place, while notifications are on. The reminder is set on your phone;
+          nothing about it is sent to us, and we learn nothing about where you go after you close Meetyr. If you rate from the
+          reminder, we note that the rating came from a reminder, with no location.
         </li>
         <li>
           <strong>How the app is working:</strong> while you're signed in, the app notes when it's open, on which days and for how long; how long its screens take to load and whether they work; and each time it asks your phone for your location, how long that took, whether it worked and how precise the reading was, in rough bands (within 25, 50 or 100 m, or more), but not the location itself. It also notes when the features that use location in the background start and stop, and, in Discover, each card that comes up and what you do with it. Each note holds your app and system version. Until they're sent, they wait on your phone. We keep them with your account for 30 days, to fix problems, to make the app faster and to count how well Discover works. No other member sees them.
@@ -349,7 +364,7 @@
         </li>
         <li>
           <strong>What we keep:</strong> only your latest spot while you share, never a trail. When the MeetUp ends,
-          we erase it and the place. Notes you write while planning go into your dialogue with them once you both agree.
+          we erase it and the place. Notes you write while planning go into your chat with them once you both agree.
         </li>
         <li>
           <strong>Meeting:</strong> when your phones show you've met, the two of you can rate each other for 24 hours,
@@ -413,7 +428,8 @@
           was private when you rated or is private now, and members you've blocked, or who blocked you, don't see you
           there. A Legend's score moves right away, so someone watching it may be able to tell how you rated it. We keep
           each Legend rating with your account (your thumb, the question and whether your answer was right) and delete
-          it if you delete your account.
+          it if you delete your account. If you undo a Legend rating, we still keep which question you answered and whether your answer was
+          right, so you aren't asked it again; that's deleted with your account too.
         </li>
         <li>
           <strong>Communities.</strong> A community a person starts is invitation only, and a business's community is for
@@ -436,7 +452,7 @@
         </li>
         <li>If you turn on People, members near you who also have People on may get your card to rate.</li>
         <li>
-          <strong>Chats:</strong> only the people in a dialogue or group chat can see its messages, under their names, and a verified business can be one of them. You can be in a group chat with someone you're not connected to, if a connection of yours started it.
+          <strong>Chats:</strong> only the people in a chat or group chat can see its messages, under their names, and a verified business can be one of them. You can be in a group chat with someone you're not connected to, if a connection of yours started it.
         </li>
         <li>
           <strong>Rants and discussions:</strong> the members of the community you post one to see it with your name and photo, as above. A rant shows how many reacted, not who.
@@ -512,10 +528,10 @@
       <ul>
         <li>
           <strong>Service providers</strong> that run Meetyr for us under contract: Supabase (database, sign-in, and
-          storage for profile photos and for the photos, videos and voice clips you add to questions, and Legend drawings), Fly.io (running Meetyr's own service that makes the
+          storage for profile photos and for the photos, videos and voice clips you add to questions and discussions, and Legend drawings), Fly.io (running Meetyr's own service that makes the
           fingerprints and still pictures for the safety checks above: the whole video passes through it, and it keeps
           nothing), Microsoft (PhotoDNA: it receives only fingerprints, never pictures), OpenAI (the safety checks of
-          question photos, Legend drawings, video stills and the sound of voice clips and videos), Resend (sending
+          question and discussion photos, Legend drawings, video stills and the sound of voice clips and videos), Resend (sending
           account emails, and alerting our team when a report comes in, with a copy of what was reported), Cloudflare
           (counting visits to our website and the web version, without cookies, and the security check described
           above), and Expo (delivering app updates; it receives a random install number, never your name or account,
@@ -598,8 +614,8 @@
         In communities, a question keeps its votes, comments and photo, video or voice clip after it closes. It's
         deleted when its asker or the host removes it, when the asker leaves or is removed from the community, or
         when the community is deleted. Your comments are also deleted when you leave or are removed from a
-        community. When a question is removed, its photo, video or voice clip is hidden from everyone, but for now we keep
-        the file, as we do for one that never made it onto a question; it's deleted 90 days after its owner deletes their account, or 1 year after if it was reported. A photo, video or voice clip Meetyr's team removes after a report is deleted 1 year later, unless the law requires us to keep it longer.
+        community. When a question or discussion is removed, its photo, video or voice clip is hidden from everyone, but for now we keep
+        the file, as we do for one that never made it onto a question or discussion; it's deleted 90 days after its owner deletes their account, or 1 year after if it was reported. A photo, video or voice clip Meetyr's team removes after a report is deleted 1 year later, unless the law requires us to keep it longer.
       </p>
       <p>
         We keep a locked copy of your account, and of everything deleted with it, for 90 days after you delete it, so
@@ -622,7 +638,7 @@
       </p>
       <p>Messages to us in the app are kept while your account exists and are deleted with it. Only you and Meetyr's support team, who sign in with two-factor authentication, can read them.</p>
       <p>
-        Chats have no time limit. A dialogue ends when either person leaves, and a group chat ends when fewer than 2 people are left. What was in it is then kept locked for 90 days and deleted. A reported message is kept for 1 year. When you delete your account, your messages and answers leave dialogues and group chats at once and go into the locked copy. If that leaves one other person, they keep their own messages for 90 days, and then it's deleted.
+        Chats have no time limit. A chat with one person ends when either person leaves, and a group chat ends when fewer than 2 people are left. What was in it is then kept locked for 90 days and deleted. A reported message is kept for 1 year. When you delete your account, your messages and answers leave chats and group chats at once and go into the locked copy. If that leaves one other person, they keep their own messages for 90 days, and then it's deleted.
       </p>
       <p>
         Community scores last as long as the community. You can stop any time: your score is hidden, and the thumbs you gave and got stay counted. The same goes if you leave. When a community is deleted, they go into its locked copy for 90 days, or longer where the law requires. When you delete your account, your thumbs go into its locked copy for 90 days, and leave other members' scores at the next batch of ratings.
