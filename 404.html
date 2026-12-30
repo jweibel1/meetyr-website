@@ -3,7 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Page not found — Meetyr</title>
+    <!-- The links' own title: a preview in Messages runs no script. -->
+    <title>Meetyr</title>
     <meta name="robots" content="noindex" />
     <!-- A business's counter code (meetyr.com/c/<code>), a person's rating link or a member's code (meetyr.com/r/<code>), opened
          where Meetyr isn't installed, or on a computer: how to get Meetyr. An iPhone that has it opens them there by itself (the
@@ -49,8 +50,10 @@
     <script>
       (function () {
         var m = location.pathname.match(/^\/(c\/[a-z2-9]{8}|r\/(?:[a-z2-9]{8}|[0-9a-f]{32}))\/?$/i);
-        if (!m) return;
-        document.title = "Meetyr";
+        if (!m) {
+          document.title = "Page not found — Meetyr";
+          return;
+        }
         document.getElementById("open").href = "meetyr://" + m[1].toLowerCase();
         document.getElementById("missing").hidden = true;
         document.getElementById("code").hidden = false;
