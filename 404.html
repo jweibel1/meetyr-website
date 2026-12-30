@@ -6,11 +6,12 @@
     <!-- The links' own title: a preview in Messages runs no script. -->
     <title>Meetyr</title>
     <meta name="robots" content="noindex" />
-    <!-- A business's counter code (meetyr.com/c/<code>), a person's rating link or a member's code (meetyr.com/r/<code>), opened
-         where Meetyr isn't installed, or on a computer: how to get Meetyr. An iPhone that has it opens them there by itself (the
-         link file in /.well-known). Anything else that isn't a page: "Page not found".
+    <!-- Every link Meetyr hands out, opened where Meetyr isn't installed, or on a computer: how to get Meetyr. An iPhone that has it opens
+         them there by itself (the link file in /.well-known). The kinds, as in the app's lib/webLinks.ts: a business's counter code (/c/),
+         a person's rating link or a member's code (/r/), an invitation to rate (/i/), a business community's code (/g/), a profile (/p/),
+         a community's post (/post/) and a private community's request link (/join/). Anything else that isn't a page: "Page not found".
          At launch the badge becomes a link to https://apps.apple.com/app/id6825135114, here and on the home page. When the mobile site
-         opens, both kinds of link can go on to app.meetyr.com, as the counter codes did before 30 December 2026. -->
+         opens, links can go on to app.meetyr.com, as the counter codes did before 30 December 2026. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -49,12 +50,27 @@
     </main>
     <script>
       (function () {
-        var m = location.pathname.match(/^\/(c\/[a-z2-9]{8}|r\/(?:[a-z2-9]{8}|[0-9a-f]{32}))\/?$/i);
-        if (!m) {
+        var id = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/, code = /^[0-9a-f]{32}$/, short = /^[a-z2-9]{8}$/;
+        // Each kind: its address in the app, and what its codes look like.
+        var kinds = {
+          c: ["c/", [short]], r: ["r/", [short, code]], i: ["invite/", [code]], g: ["group/", [code]],
+          p: ["profile/", [id]], post: ["connections/post/", [id]], join: ["community-request/", [id]],
+        };
+        var m = location.pathname.toLowerCase().match(/^\/([a-z]+)\/([0-9a-z-]+)\/?$/);
+        var kind = m && Object.prototype.hasOwnProperty.call(kinds, m[1]) ? kinds[m[1]] : null;
+        if (!kind || !kind[1].some(function (like) { return like.test(m[2]); })) {
           document.title = "Page not found — Meetyr";
           return;
         }
-        document.getElementById("open").href = "meetyr://" + m[1].toLowerCase();
+        var to = "meetyr://" + kind[0] + m[2];
+        if (m[1] === "post") {
+          // Which community it's in, and whether it's a discussion, a rant or a question.
+          var q = new URLSearchParams(location.search);
+          var group = (q.get("group") || "").toLowerCase();
+          var what = /^(topic|rant|question)$/.exec(q.get("kind") || "");
+          if (what && id.test(group)) to += "?kind=" + what[1] + "&group=" + group;
+        }
+        document.getElementById("open").href = to;
         document.getElementById("missing").hidden = true;
         document.getElementById("code").hidden = false;
       })();

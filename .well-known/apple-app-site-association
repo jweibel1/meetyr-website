@@ -10,7 +10,27 @@
           },
           {
             "/": "/r/*",
-            "comment": "A person's rating link or a member's code (meetyr.com/r/<code>). The rest of meetyr.com opens in the browser."
+            "comment": "A person's rating link or a member's code (meetyr.com/r/<code>)."
+          },
+          {
+            "/": "/i/*",
+            "comment": "An invitation to rate someone (meetyr.com/i/<code>)."
+          },
+          {
+            "/": "/g/*",
+            "comment": "A business community's code (meetyr.com/g/<code>)."
+          },
+          {
+            "/": "/p/*",
+            "comment": "A person's or a business's profile (meetyr.com/p/<id>)."
+          },
+          {
+            "/": "/post/*",
+            "comment": "A post in a community (meetyr.com/post/<id>?kind=&group=)."
+          },
+          {
+            "/": "/join/*",
+            "comment": "A private community's request link (meetyr.com/join/<key>). The rest of meetyr.com opens in the browser."
           }
         ]
       }
