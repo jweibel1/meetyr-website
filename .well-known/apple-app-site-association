@@ -6,7 +6,11 @@
         "components": [
           {
             "/": "/c/*",
-            "comment": "Only a business's counter code (meetyr.com/c/<code>) opens Meetyr; the rest of meetyr.com opens in the browser."
+            "comment": "A business's counter code (meetyr.com/c/<code>)."
+          },
+          {
+            "/": "/r/*",
+            "comment": "A person's rating link or a member's code (meetyr.com/r/<code>). The rest of meetyr.com opens in the browser."
           }
         ]
       }

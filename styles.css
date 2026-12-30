@@ -127,6 +127,11 @@ a:hover {
   color: #ece6ff;
 }
 
+.hero p a {
+  color: var(--white);
+  text-decoration: underline;
+}
+
 .badge {
   display: inline-block;
   margin-top: 28px;
